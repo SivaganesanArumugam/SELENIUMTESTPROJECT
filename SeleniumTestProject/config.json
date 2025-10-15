@@ -1,0 +1,5 @@
+{
+  "BaseUrl": "https://the-internet.herokuapp.com/login",
+  "Browser": "chrome",
+  "Timeout": 10
+}

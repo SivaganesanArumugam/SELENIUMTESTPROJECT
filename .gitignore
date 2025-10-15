@@ -1,0 +1,69 @@
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+
+# --- IDEs / editors ---
+.vscode/
+.vscode-test/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# --- Visual Studio artifacts ---
+.vs/
+
+# --- Build outputs ---
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+[Bb]enchmarkDotNet.Artifacts/
+TestResults/
+*.cache/
+*.mdb
+*.pdb
+
+# --- NuGet ---
+*.nupkg
+*.snupkg
+packages/
+*.nuget.props
+*.nuget.targets
+.nuget/
+
+# --- Coverage / reports ---
+coverage/
+coverage.cobertura.xml
+TestResult.xml
+*.trx
+reports/
+logs/
+
+# --- Selenium test artifacts ---
+screenshots/
+downloads/
+videos/
+allure-results/
+allure-report/
+
+# --- Drivers & binaries (usually don’t commit these) ---
+drivers/
+*.exe
+*.dll
+
+# --- Config / local secrets (keep templates checked in) ---
+*.local.json
+*.local.config
+*.local.settings.json
+appsettings.Development.json
+
+# --- Resharper / Rider ---
+_ReSharper.Caches/
+*.DotSettings.user
+
+# --- Others ---
+*.svclog
+*.scc
+*.tsbuildinfo
